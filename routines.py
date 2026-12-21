@@ -87,7 +87,7 @@ def tool_date(tool):
         j = ix.index(m.group(1))
         val = []
         for n in range(2,6): val.append(int(m.group(n)))
-        return f"{j}{val[0]:04d}_{val[1]:01d}_{val[2]:02d}_{val[3]:02d}"
+        return f"{val[0]:04d}_{val[1]:01d}_{val[2]:02d}_{val[3]:02d}_{j}"
     
 
     # genus/innovus/tempus

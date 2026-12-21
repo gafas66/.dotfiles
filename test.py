@@ -16,15 +16,17 @@ if os.path.exists("/home/demo_10g"):
     ]
 elif os.path.exists("/home/idsproj01/trusted/projects/TrEB"):
     wdir = [
-        ["Pattern analyzer Synth",      "/home/icdaproj01/bcdc_wcc/Design/APEC_01/_cad/backend2/pattern_analyzer/1_syn/"],
-        ["Pattern analyzer PnR",        "/home/icdaproj01/bcdc_wcc/Design/APEC_01/_cad/backend2/pattern_analyzer/2_pnr/"],
+        ["Pattern analyzer Synth",      "/home/icdaproj01/bcdc_wcc/Design/APEC_01/_cad/backend2/pattern_analyzer_and_adcrx/1_syn/"],
+        ["Pattern analyzer PnR",        "/home/icdaproj01/bcdc_wcc/Design/APEC_01/_cad/backend2/pattern_analyzer_and_adcrx/2_pnr/"],
+        ["Pattern analyzer Calibre",    "/home/icdaproj01/bcdc_wcc/Design/APEC_01/_cad/backend2/pattern_analyzer_and_adcrx/3_calibre/"],
         ["Pattern_generator (APECS 1)", "/home/icdaproj01/bcdc_wcc/Design/APEC_01/_cad/backend/pattern_gen/2_pnr\n"],
         
-        ["cerberus07",                  "/home/idsproj01/trusted/projects/TrEB/Design/Cerberus_ASIC/_cad/Digital/user/uenal/syn/chip_cerberus_22fdx_r07"],
+        ["cerberus07",                  "/home/idsproj01/trusted/projects/TrEB/Design/Cerberus_ASIC/_cad/Digital/user/uenal/syn"],
         ["cerbKOF",                     "/home/idsproj01/trusted/projects/TrEB/Design/Cerberus_ASIC/_cad/Digital/user/kofoed/TReB"],
         ["from_WCC",                    "/home/icdaproj01/bcdc_wcc/Design/APEC_01/_cad/backend/from_wcc"],
         ["ocean12",                     "/home/ocean12/Design/OCEAN_22FDX_02/_cad/digital/atz/pnr_innovus/ocean12_22fdx_02_v18_2eco"],
-  ]
+        ["metis1 final PNR",            "/home/idsproj01/trusted/projects/TrEB/Design/TReB_ASIC_01/_cad/Digital/user/atz/pnr_innovus/chip_metis_22fdx_r35_pnr01_eco1_phys_fix"],
+    ]
 #        ["RC7",           "/home/EPI/project/EUPILOT/VEC/usr/esk/pnr_innovus/pcie_r08_v4/INNOVUS/WORK004_vec_top/3_calibre"],
 #        ["RC6",           "/home/EPI/project/EUPILOT/VEC/usr/esk/pnr_innovus/pcie_r08_v4/INNOVUS/WORK004_vec_top/calibre_RC6"],
 #        ["pattern_gen",   "/home/icdaproj01/bcdc_wcc/Design/APEC_01/_cad/backend/pattern_gen/2_pnr"],

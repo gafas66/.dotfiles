@@ -320,6 +320,30 @@ Testing out line-reminder package - test at work failed!
   ;  (global-line-reminder-mode t))
 #+end_src
 
+*** Terminal colors (shell/eat/ansi)
+
+From web - terminal-colors
+
+Hi-lock: ((#[257 "\301\300\305\302\242\306#*\207" [nil nil ("^.*\\(?:^**WARN\\).*\\(?:$\\)
+?") search-spaces-regexp case-fold-search re-search-forward t] 5 "
+
+(fn LIMIT)"] (0 'hi-green prepend)))
+Hi-lock: ((#[257 "\301\300\305\302\242\306#*\207" [nil nil ("^.*\\(?:^**ERRO\\).*\\(?:$\\)
+?") search-spaces-regexp case-fold-search re-search-forward t] 5 "
+
+(fn LIMIT)"] (0 'hi-red-b prepend)))
+
+#+begin_src emacs-lisp
+  ;;(use-package terminal-colors
+  ;;  :config
+  ;;  ;; gnome-terminal-tango-light;konsole-white-on-black;terminator-tango/rxvt/ambience/solarize/gruvbox-dark/gruvbox-light/dracula
+  ;;  (setq terminal-colors-default-theme "terminator-ambience")
+  ;;  (with-eval-after-load 'eat
+  ;;    (terminal-colors-eat-mode 1)
+  ;;    (highlight-regexp "^.*\\(?:^**WARN\\).*\\(?:$\\)
+  ;;?" 'hi-green)))
+#+end_src
+
 ** EAT Shell inside emacs
 
 Using *eat* as main shell for now, works reasonably well, and seems to
@@ -1202,6 +1226,12 @@ Below mode is intended to be used to highlight interesting stuff in innovus/etc 
     (highlight-lines-matching-regexp "^ *Slack:=.*$" 'hi-red-b)
     )
   (global-set-key (kbd "<f5>") 'ek-hi-set)
+  (add-hook 'eat-mode-hook
+  	  (lambda ()
+  	    (highlight-lines-matching-regexp "^**WARN:.*$" 'hi-green-b)
+  	    (highlight-lines-matching-regexp "^**ERR.*$" 'hi-red-b)
+  	    (highlight-lines-matching-regexp "^ *Slack:=.*$" 'hi-red-b)
+  	    ))
 
 #+end_src
 

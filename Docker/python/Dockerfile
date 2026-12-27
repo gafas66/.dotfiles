@@ -8,7 +8,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update -yq \
     && apt-get install emacs x11-utils openssh-server sudo -yq \
     && apt-get install iproute2 iputils-ping iputils-tracepath -yq \
-    && apt-get install firefox-esr \
+    && apt-get install firefox-esr -yq \
     && apt-get clean 
 
 RUN pip install --no-cache-dir \

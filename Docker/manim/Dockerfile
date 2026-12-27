@@ -17,9 +17,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     texlive-latex-extra \
     texlive-fonts-extra \
     texlive-science \
+    dvisvgm \
     && rm -rf /var/lib/apt/lists/*
-
-#RUN apt-get install texlive-dvisvgm -yq 
 
 # Start command (overridden by compose.yml)
 CMD ["/usr/sbin/sshd","-D"]

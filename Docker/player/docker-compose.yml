@@ -2,6 +2,7 @@ services:
   player_stage:
     hostname: ps
     container_name: ps
+    image: playerstage
     build:
       dockerfile: Dockerfile
       context: ./

@@ -2,7 +2,7 @@ services:
   trixie:
     hostname: trixie
     container_name: trixie
-    image: mypython
+    image: mypython:1.0
     build:
       dockerfile: Dockerfile
       context: ./

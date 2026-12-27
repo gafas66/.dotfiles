@@ -1,6 +1,6 @@
 # -*- dockerfile -*-
 
-FROM mypython
+FROM mypython:1.0
 
 # Prevent interactive prompts during package installation
 ENV DEBIAN_FRONTEND=noninteractive

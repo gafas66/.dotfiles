@@ -1,12 +1,12 @@
 services:
-  webserver:
-    hostname: debiam
-    container_name: debian
+  trixie:
+    hostname: trixie
+    container_name: trixie
     build:
       dockerfile: Dockerfile
       context: ./
     ports:
-      - 2228:22
+      - 2222:22
       - 8080:80
     volumes:
         - home:/home/erik

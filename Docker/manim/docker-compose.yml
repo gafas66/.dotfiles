@@ -2,10 +2,10 @@ services:
   manim:
     #hostname: manim
     #container_name: manim
-    image: manim
-    build:
+    build: ./
       dockerfile: Dockerfile
       context: ./
+    image: manim
     ports:
       - 2223:22
     volumes:

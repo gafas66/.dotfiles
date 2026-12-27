@@ -2,10 +2,10 @@ services:
   trixie:
     hostname: trixie
     container_name: trixie
-    image: mypython:1.0
-    build:
+    build: ./
       dockerfile: Dockerfile
       context: ./
+    image: mypython:1.0
     ports:
       - 2222:22
       - 8080:80

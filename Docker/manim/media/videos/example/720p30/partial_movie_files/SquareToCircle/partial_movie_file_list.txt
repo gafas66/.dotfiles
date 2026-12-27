@@ -1,4 +1,0 @@
-# This file records the segment order used by Manim.
-file 'file:/manim/media/videos/example/720p30/partial_movie_files/SquareToCircle/0527c6ee27985ff3df09dbb9c2583b5f14aa6cf2e61c810f50a068a5e26bdb04.mp4'
-file 'file:/manim/media/videos/example/720p30/partial_movie_files/SquareToCircle/6367e75bc3ebf903f11e542c959ca2ea878cab2797048ce8cb951580146653c8.mp4'
-file 'file:/manim/media/videos/example/720p30/partial_movie_files/SquareToCircle/4782f733083af339b432e8f876c0520c5c53cc356286627dafbbe1c916d53729.mp4'

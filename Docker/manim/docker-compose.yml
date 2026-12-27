@@ -1,0 +1,16 @@
+services:
+  manim:
+    #hostname: manim
+    #container_name: manim
+    image: manim
+    build:
+      dockerfile: Dockerfile
+      context: ./
+    ports:
+      - 2223:22
+    volumes:
+        - home:/home/erik
+volumes:
+  home:
+    external: true
+    name: home

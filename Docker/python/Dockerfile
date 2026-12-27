@@ -12,7 +12,7 @@ RUN apt-get update -yq \
 
 RUN pip install --no-cache-dir \
 cherrypy flask gunicorn tabulate types-tabulate \
-ruff flake8 pylint pyright mypy \
+ruff flake8 pylint pyright mypy
 
 # Add user and enable x11 through ssh
 RUN useradd -s /bin/bash erik \

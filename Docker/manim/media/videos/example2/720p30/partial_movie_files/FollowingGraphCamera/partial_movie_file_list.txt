@@ -1,4 +1,0 @@
-# This file records the segment order used by Manim.
-file 'file:/manim/media/videos/example2/720p30/partial_movie_files/FollowingGraphCamera/480c6214c8cae97da0811bf5d897dd5e9493c0f5119fae3fd20e0bb0f2738361.mp4'
-file 'file:/manim/media/videos/example2/720p30/partial_movie_files/FollowingGraphCamera/e7a08081923ec0d9f0e5f81330aabc08d97aaf73aad739dac072f88ace36495e.mp4'
-file 'file:/manim/media/videos/example2/720p30/partial_movie_files/FollowingGraphCamera/000d3935846f326ad2733af47584bdca36ae56d95611a6cb091b40e50bd39b3e.mp4'

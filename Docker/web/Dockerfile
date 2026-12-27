@@ -4,9 +4,11 @@ FROM python:trixie
 
 RUN apt-get update -yq \
     && apt-get install emacs x11-utils openssh-server sudo -yq \
-	&& apt-get install iproute2 iputils-ping iputils-tracepath -yq \
-	&& apt-get install python3-setuptools -yq \
-	&& apt-get clean 
+    && apt-get install iproute2 iputils-ping iputils-tracepath -yq \
+    && apt-get install python3-setuptools -yq \
+    && apt-get install xfce4 lightdm dbus-x11 \
+    && apt-get install cinnamon \
+    && apt-get clean 
 
 RUN pip install cherrypy flask gunicorn \
 tabulate ruff flake8 pylint pyright mypy types-tabulate \

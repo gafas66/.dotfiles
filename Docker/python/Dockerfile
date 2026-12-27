@@ -7,12 +7,12 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update -yq \
     && apt-get install emacs x11-utils openssh-server sudo -yq \
-	&& apt-get install iproute2 iputils-ping iputils-tracepath -yq \
-	&& apt-get clean 
+    && apt-get install iproute2 iputils-ping iputils-tracepath -yq \
+    && apt-get clean 
 
 RUN pip install --no-cache-dir \
-cherrypy flask gunicorn tabulate types-tabulate \
-ruff flake8 pylint pyright mypy
+    cherrypy flask gunicorn tabulate types-tabulate \
+    ruff flake8 pylint pyright mypy
 
 # Add user and enable x11 through ssh
 RUN useradd -s /bin/bash erik \
